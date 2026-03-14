@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+# Import core agent manager and built-in agent definitions
 from vibe.core.agents.manager import AgentManager
 from vibe.core.agents.models import (
     ACCEPT_EDITS,
